@@ -1,0 +1,31 @@
+# Deep Learning
+tensorflow
+
+# Transformer Models (keep TensorFlow-compatible v4)
+transformers<5
+datasets
+sentencepiece
+tokenizers
+huggingface_hub
+
+# Data Processing
+pandas
+numpy
+scipy
+
+# Machine Learning
+scikit-learn
+
+# NLP
+nltk
+regex
+
+# Visualization
+matplotlib
+seaborn
+
+# Utilities
+tqdm
+PyYAML
+joblib
+ipykernel
